@@ -1,2 +1,2 @@
 # PROYECT-6
-Conectando Perplexity y Gamma
+Coneccion con genially
